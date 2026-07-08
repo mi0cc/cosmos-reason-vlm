@@ -16,6 +16,8 @@
 # Misc
 /data
 /outputs
+/assets
+
 /results
 /checkpoints
 /examples/**/data
